@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ChartOfAccountsPredefinedItems" version="2.21">
+	<Item id="cd29e30e-249e-4813-a626-e6601f22457e">
+		<Name>СтудентыНаПлатнойОснове</Name>
+		<Code>001</Code>
+		<Description>Студенты на платной основ</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>true</OffBalance>
+		<Order/>
+		<AccountingFlags/>
+	</Item>
+	<Item id="3cd7210b-4e6d-45a3-a764-399c8acecb8e">
+		<Name>ОсновныеСредства</Name>
+		<Code>01</Code>
+		<Description>Основные средства</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order/>
+		<AccountingFlags/>
+	</Item>
+	<Item id="66ae87ba-5c3a-4254-a980-cee5229469ec">
+		<Name>Материалы</Name>
+		<Code>10</Code>
+		<Description>Материалы</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order/>
+		<AccountingFlags/>
+	</Item>
+	<Item id="ce435957-cbe1-4c7c-9d21-b1d19b3c7407">
+		<Name>Касса</Name>
+		<Code>50</Code>
+		<Description>Касса</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order/>
+		<AccountingFlags/>
+	</Item>
+	<Item id="c0edd933-1a26-4a31-bd92-25925efbc94d">
+		<Name>РасчетныйСчет</Name>
+		<Code>51</Code>
+		<Description>Расчетный счет</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order/>
+		<AccountingFlags/>
+	</Item>
+	<Item id="b3ec69b0-b6c4-4d2c-a799-996161bdcec0">
+		<Name>РасчетыСПоставщиками</Name>
+		<Code>60</Code>
+		<Description>Расчеты с поставщиками</Description>
+		<AccountType>Passive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order/>
+		<AccountingFlags/>
+	</Item>
+	<Item id="547a2abd-c122-4bab-942a-b2c391f4ac83">
+		<Name>РасчетыСоСтудентами</Name>
+		<Code>62</Code>
+		<Description>Расчеты со студентами</Description>
+		<AccountType>Passive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order/>
+		<AccountingFlags/>
+	</Item>
+	<Item id="f4e96592-83d0-4e5a-b584-bcfc07bc85e4">
+		<Name>Налоги</Name>
+		<Code>68</Code>
+		<Description>Налоги</Description>
+		<AccountType>Passive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order/>
+		<AccountingFlags/>
+	</Item>
+	<Item id="0a93a88f-741b-48cb-91d5-d1317afeda56">
+		<Name>ОплатаТрудаПреподавателей</Name>
+		<Code>70</Code>
+		<Description>Оплата труда преподавател</Description>
+		<AccountType>Passive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order/>
+		<AccountingFlags/>
+	</Item>
+	<Item id="3a3c03b4-34cb-43c9-a085-3dea61859a17">
+		<Name>ПрочиеРасчеты</Name>
+		<Code>76</Code>
+		<Description>Прочие расчеты</Description>
+		<AccountType>Passive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order/>
+		<AccountingFlags/>
+	</Item>
+</PredefinedData>
